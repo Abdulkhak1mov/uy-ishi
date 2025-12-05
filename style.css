@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(182, 196, 196);
+}
+
+.san{
+    background-color: rgb(76, 76, 84);
+    height: 2000px;
+}
+
+h1{
+    color: white;
+    text-align: center;
+}
+
+.kuchuk{
+    margin-left: 650px;
+    width: 600px;
+    height: 400px;
+}
+
+h2{
+    text-align: center;
+    color: white;
+}
+
+td{
+    background-color: brown;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    margin-left: 200px;
+}
+
+.header th {
+    background: #ff6a2a;
+    padding: 18px;
+    font-size: 22px;
+}
+
+table td {
+    background: #0d2448;
+    padding: 18px;
+    border: 1px solid #355987;
+}
+
+
+.man{
+    margin-bottom:10px;
+    text-align: center;
+    color: white;
+    
+    
+}
+.card{
+    width: 50%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: #2f2f38;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.ular{
+    height: 300px;
+    margin: 0px;
+}
